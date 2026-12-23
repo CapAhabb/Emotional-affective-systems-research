@@ -1,7 +1,7 @@
 # Project Status
 
 **Status date:** 2026-12-23  
-**State:** Initial consolidation active; origin-document migration verified; implementation migration pending.
+**State:** Consolidation active; original concept documents and P1–P4 source package imported; verification and remaining workstreams pending.
 
 ## Current canonical design boundary
 
@@ -13,26 +13,33 @@
 
 This is the current design boundary. Conformance of each extant implementation and document remains to be checked.
 
-## Workstream status
+## Migration status
 
-| Area | Known source state | ASRE migration state |
-|---|---|---|
-| Original concept | `emo-echo-complete` contains original concept/specification lineage | Four origin text files imported byte-identically; PDF master specification remains source-linked, not yet migrated |
-| P1–P4 engine | Reported baseline short SHA `d0cd3b7bd3708a5c` | Exact full hash and source content require re-verification |
-| P5–P7 | Separate source branch exists | Keep separate; migration pending |
-| P8 | Separate branch descends from P5–P7 | Keep separate; migration and acceptance pending |
-| Wrapper | Implementation commit `7e57d80...` is on source `main`, not `test-wrapper` | Interface/dependency audit pending |
-| Neural Observatory | Visualization application/specification exists | Migrate separately; visualization is not validated neural localization |
-| Gate A | BLOCKED in recorded project state | Remains BLOCKED |
-| Decision 9 | HOLD in recorded project state | Remains HOLD |
+| Area | ASRE state |
+|---|---|
+| Original Emo-AI origin documents | Four text files imported byte-identically; master specification PDF still source-linked/pending binary migration |
+| P1–P4 engine | Python modules, tests, package metadata, YAML configurations, counterexamples, and JSON metrics imported; 51 files verified by matching Git blob SHA-1 |
+| P1–P4 research scripts and documents | Imported from the same source commit; separate migration manifest still to be completed |
+| P1–P4 audit reports | Directives 005–007 reports imported; exact manifest verification pending |
+| P5–P7 | Separate source branch; not yet migrated |
+| P8 | Separate source branch; not yet migrated |
+| Wrapper | Implementation commit `7e57d80...` is on source `main`, not `test-wrapper`; not yet migrated |
+| Neural Observatory | Visualization application/specification exists; not yet migrated |
+| Gate A | BLOCKED in recorded project state |
+| Decision 9 | HOLD in recorded project state |
 
-## Verified migration completed
+## Verified migration evidence
 
-Four text files from `CapAhabb/emo-echo-complete` at commit `19c68fa5eee14d3774e8e27d04ee0a50feaebed1` were imported under `99_HISTORICAL_REFERENCE/EMO_ECHO_ORIGIN/`. Source and destination Git blob SHA-1 values match for all four, and a direct source/destination content comparison returned byte-identical for each. See [migration manifest](06_VERIFICATION/MIGRATION_MANIFEST.md).
+- [Original Emo-AI origin-document manifest](06_VERIFICATION/MIGRATION_MANIFEST.md): 4/4 files byte-identical; source/destination Git blob SHA-1 values match.
+- [P1–P4 engine import manifest](06_VERIFICATION/P1_P4_MIGRATION_MANIFEST.md): 51/51 files have matching source/destination Git blob SHA-1 values.
 
 ## Known audit findings to preserve and revalidate
 
-Prior audits recorded shape handling that can silently reset or broadcast, custom event-time behavior, midpoint Euler behavior in EXACT mode, baseline dwell accounting, and ignored evidence metadata. These findings must be rechecked against the exact imported commit; do not assume they are fixed or necessarily present in a later baseline.
+Prior audits recorded shape handling that can silently reset or broadcast, custom event-time behavior, midpoint Euler behavior in EXACT mode, baseline dwell accounting, and ignored evidence metadata. Revalidate these against the exact imported commit; do not assume they are fixed or necessarily present in a later baseline.
+
+## Verification boundary
+
+No tests have been executed in the new repository. Imported test files are preserved source artifacts, not passing test evidence. Matching Git blob SHA-1 values establish content identity only; they do not establish runtime compatibility, correctness, or scientific validity.
 
 ## Status discipline
 
