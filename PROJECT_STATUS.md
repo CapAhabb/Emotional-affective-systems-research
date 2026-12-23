@@ -1,7 +1,7 @@
 # Project Status
 
 **Status date:** 2026-12-23  
-**State:** Consolidation active; original concept documents and P1–P4 source package imported; verification and remaining workstreams pending.
+**State:** Consolidation populated; imported content checksummed; runtime verification and final reconciliation remain open.
 
 ## Current canonical design boundary
 
@@ -11,40 +11,43 @@
 - Opposing activations remain independent and do not cancel.
 - No 12-dimensional expansion, no RASS, and no observer implementation in the canonical engine.
 
-This is the current design boundary. Conformance of each extant implementation and document remains to be checked.
+Conformance of every imported branch and document remains to be checked.
 
-## Migration status
+## Migration inventory
 
-| Area | ASRE state |
-|---|---|
-| Original Emo-AI origin documents | Four text files imported byte-identically; master specification PDF still source-linked/pending binary migration |
-| P1–P4 engine | Python modules, tests, package metadata, YAML configurations, counterexamples, and JSON metrics imported; 51 files verified by matching Git blob SHA-1 |
-| P1–P4 research scripts and documents | Imported from the same source commit; separate migration manifest still to be completed |
-| P1–P4 audit reports | Directives 005–007 reports imported; exact manifest verification pending |
-| P5–P7 | Separate source branch; not yet migrated |
-| P8 | Separate source branch; not yet migrated |
-| Wrapper | Implementation commit `7e57d80...` is on source `main`, not `test-wrapper`; not yet migrated |
-| Neural Observatory | Visualization application/specification exists; not yet migrated |
-| Gate A | BLOCKED in recorded project state |
-| Decision 9 | HOLD in recorded project state |
+| Batch | Files | Content identity check |
+|---|---:|---|
+| Original Emo-AI origin documents | 4 | 4/4 byte-identical; Git blob SHA-1 matches |
+| P1–P4 engine, tests, configs, counterexamples, metrics | 51 | 51/51 Git blob SHA-1 matches |
+| P1–P4 research scripts, documentation, and Directive 005–007 reports | 39 | 39/39 Git blob SHA-1 matches |
+| P5–P7 and P8 overlays | 22 | 22/22 Git blob SHA-1 matches |
+| Wrapper and Neural Observatory application/docs | 31 | 31/31 Git blob SHA-1 matches |
+| Additional historical governance and P5/P8 audit documents | 10 | 10/10 Git blob SHA-1 matches |
+| **Total** | **157** | **157 imported text files verified by content-addressed Git blob SHA-1 comparison** |
 
-## Verified migration evidence
+See the six manifests in `06_VERIFICATION/`. Matching Git blob SHA-1 values verify content identity for the listed files; they do not verify runtime behavior or scientific correctness.
 
-- [Original Emo-AI origin-document manifest](06_VERIFICATION/MIGRATION_MANIFEST.md): 4/4 files byte-identical; source/destination Git blob SHA-1 values match.
-- [P1–P4 engine import manifest](06_VERIFICATION/P1_P4_MIGRATION_MANIFEST.md): 51/51 files have matching source/destination Git blob SHA-1 values.
+## Remaining migration items
 
-## Known audit findings to preserve and revalidate
+- Original master specification PDF and other binary artifacts have not been imported through a byte-verifiable binary path.
+- P5–P7 rollback bundles and other binary backup archives remain in the source repository.
+- Binary observatory images/plots and generated ZIP archives remain source-linked rather than duplicated.
+- The exact relationship between the reported engine digest `d0cd3b7bd3708a5c` and the imported source commit must still be independently established.
 
-Prior audits recorded shape handling that can silently reset or broadcast, custom event-time behavior, midpoint Euler behavior in EXACT mode, baseline dwell accounting, and ignored evidence metadata. Revalidate these against the exact imported commit; do not assume they are fixed or necessarily present in a later baseline.
+## Verification state
 
-## Verification boundary
+- No tests have been executed in ASRE after migration.
+- No Python package installation or application build has been performed in this environment.
+- No wrapper-to-engine integration test has been run in the consolidated layout.
+- Imported test files and audit reports are preserved evidence, not a current passing-test claim.
 
-No tests have been executed in the new repository. Imported test files are preserved source artifacts, not passing test evidence. Matching Git blob SHA-1 values establish content identity only; they do not establish runtime compatibility, correctness, or scientific validity.
+## Recorded project constraints
 
-## Status discipline
+- Gate A: BLOCKED.
+- Decision 9: HOLD.
+- Decision 1, Decision 2 (Approach A), and Decision 7 remain prior recorded decisions; preserve exact decision records and verify their source documents during further migration.
+- Category S specification work is not implementation authorization.
 
-- A passing test must name the commit, command, environment, and captured result.
-- A fix must identify the defect, code change, regression test, and verification evidence.
-- Specification approval is not implementation authorization.
-- Migration is complete only when source and destination paths and SHA-1 checksums are recorded and compared.
-- Software tests do not by themselves establish scientific validity.
+## Source repository disposition
+
+All source repositories and branches remain intact. No repository has been archived, hidden, deleted, renamed, force-pushed, or rewritten. ASRE is not yet declared the sole authoritative replacement until remaining binary artifacts, source lineage, and runtime verification are reconciled.
