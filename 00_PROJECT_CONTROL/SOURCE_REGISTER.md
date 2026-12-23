@@ -1,10 +1,10 @@
 # Source Repository Register
 
-This register identifies known source repositories. It does not claim their contents have been migrated.
+This register identifies known source repositories. It does not claim their contents have all been migrated.
 
 | Source | Observed baseline | Role and handling |
 |---|---|---|
-| [emo-echo-complete](https://github.com/CapAhabb/emo-echo-complete) | `main` at `19c68fa5eee14d3774e8e27d04ee0a50feaebed1` | Original Emo-AI concept, master specification, theoretical notes, and computational embodiment note. Preserve origin and attribution. |
+| [emo-echo-complete](https://github.com/CapAhabb/emo-echo-complete) | `main` at `19c68fa5eee14d3774e8e27d04ee0a50feaebed1` | Original Emo-AI concept, master specification, theoretical notes, and computational embodiment note. Preserve origin and attribution. Four text files have been imported byte-identically; master specification PDF remains pending. |
 | [EmoLabs](https://github.com/CapAhabb/EmoLabs) | `main` at `9a915b4085a33999cae8a060084eefd7a9e6f547`; separate P5–P7 branches | Earlier math-audit and stabilization work. Inventory reports, experiments, and source. |
 | [Emo_strict_audit_-_fix](https://github.com/CapAhabb/Emo_strict_audit_-_fix) | `main` `7e57d80a4b46f59fc1f38d900f173187402fbd42`; `bio-atlas-spatial-architecture` `6b5530e5a925d56d344816bb7f35c21628e465bd`; P5–P7 `5a5ca6021dcc0e38dd57d57280e0e990ffb02397`; P8 `d31a5866bd2e1c64415620b6492f456b0d952ce7`; `test-wrapper` `69a3727a96120fe2c05f744243f1327e8d4ae77b` | Remediation, workstreams, wrapper, observatory, project control, audits, and experiments. Primary implementation source; migrate by bounded workstream, not as a mixed branch dump. |
 
