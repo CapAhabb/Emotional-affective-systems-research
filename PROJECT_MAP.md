@@ -3,8 +3,9 @@
 ## Authoritative navigation
 - `README.md` — project overview and entry points.
 - `PROJECT_STATUS.md` — current migration, verification, and gate state.
+- `01_ARCHITECTURE/EMO_AI_MASTER_DETAIL_SPECIFICATION_V2.md` — proposed master detail specification (EMO-MDS-002, v2.0).
 - `00_PROJECT_CONTROL/` — current project governance, provenance, and change control.
-- `01_ARCHITECTURE/` — current canonical model boundary.
+- `01_ARCHITECTURE/` — current canonical model boundary and master architecture documents.
 - `02_ENGINE/P1_P4/` — P1–P4 base engine package and its imported tests/configurations/results.
 - `03_WORKSTREAMS/P5_P7/` — P5–P7 branch-specific overlay on P1–P4.
 - `03_WORKSTREAMS/P8/` — P8 branch-specific overlay on P5–P7.
