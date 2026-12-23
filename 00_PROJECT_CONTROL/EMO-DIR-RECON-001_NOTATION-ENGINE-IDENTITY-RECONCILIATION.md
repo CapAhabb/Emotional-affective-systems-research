@@ -88,8 +88,8 @@ The reported scan found no additional mathematical-symbol occurrences of `P`, `�
 - `FEEDBACK_STABILITY_ANALYSIS.md`: distinguishes `m_λ` (recovery half-time) from `m_κ` (steady-state gain without extending post-input persistence).
 - `PARAMETER_IDENTIFIABILITY_ANALYSIS.md`: treats `κ_0`, `m_κ`, `δ_{κ,max}`, and `K_κ` as input-gain parameters.
 - `EXCITATION_PROTOCOL_DESIGN.md` and experiment reports: use `κ` for onset slope and steady gain.
-- `02_ENGINE/P1_P4/configs/*.yaml`: locked runtime defaults include `kappa_0=0.20), `delta_kappa_max=0.60), `k_sat_kappa=0.25), `mod_kappa=1.5), and mode-1 scale 1.40.
-- `directive_003.yaml`: contains experiment-specific sweeps, including `kappa_0=0.30), `delta_kappa_max=0.45), and `k_sat_kappa=0.20) (including a 0.45 / hill-n 2.0 recommendation).
+- `02_ENGINE/P1_P4/configs/*.yaml`: locked runtime defaults include `kappa_0=0.20`, `delta_kappa_max=0.60`, `k_sat_kappa=0.25`, `mod_kappa=1.5`, and mode-1 scale 1.40.
+- `directive_003.yaml`: contains experiment-specific sweeps, including `kappa_0=0.30`, `delta_kappa_max=0.45`, and `k_sat_kappa=0.20` (including a 0.45 / hill-n 2.0 recommendation).
 - `03_WORKSTREAMS/P5_P7/MATHEMATICAL_SPECIFICATION.md`: same semantic definition of `κ` as input sensitivity.
 
 **Conclusion:** The reported audit found `κ` semantically consistent throughout P1–P4 as input sensitivity/gain, not persistence or stiffness.
