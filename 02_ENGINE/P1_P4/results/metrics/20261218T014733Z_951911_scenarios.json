@@ -1,0 +1,964 @@
+{
+  "experiment_name": "scenarios",
+  "timestamp_utc": "20261218T014733Z",
+  "reproducibility": {
+    "python_version": "3.11.2",
+    "git_commit": "no_git_repo",
+    "engine_sha256": "5131031b660c6368",
+    "spec_version": "0.1-audit-aligned",
+    "dependencies": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "hypothesis": "6.177.1",
+      "pytest": "8.4.2",
+      "SALib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "results": {
+    "scenarios": [
+      {
+        "scenario_id": "SC01_OPPOSING_DIRECTIONAL",
+        "title": "Simultaneous high +X and -X activation",
+        "classification": "INVARIANT_TEST",
+        "architecture": "A",
+        "status": "PASS",
+        "expected_properties": "Both +X and -X remain elevated simultaneously; axis_conflict > 0.5; no cancellation.",
+        "wall_time_sec": 0.08669074399995225,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 121,
+          "final_E": [
+            0.34121026300015905,
+            0.33774736474598854,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.0
+          ],
+          "max_E": [
+            0.8328604891521653,
+            0.8173408559721304,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.0
+          ],
+          "sd_E": [
+            0.18117042070285388,
+            0.17594708778445037,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16
+          ],
+          "rmssd_E": [
+            0.015490500308788199,
+            0.01458406776228567,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {
+          "max_X_conflict": 0.8173408559721304
+        }
+      },
+      {
+        "scenario_id": "SC02_BASELINE_UPPER_BOUNDARY",
+        "title": "Baseline at 1.0 and 0.99 corner sensitivity",
+        "classification": "INVARIANT_TEST",
+        "architecture": "A",
+        "status": "PASS",
+        "expected_properties": "Zero NaN/Inf; zero_pos_headroom flagged at B=1.0; exposes corner gain asymmetry near B=0.95.",
+        "wall_time_sec": 0.01366785299978801,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 21,
+          "final_E": [
+            1.0,
+            0.9742612264288245,
+            0.9257387735711755,
+            0.6927999762468992,
+            0.6963412003004138,
+            0.6967346696396931
+          ],
+          "final_B": [
+            1.0,
+            0.95,
+            0.95,
+            0.99,
+            0.999,
+            1.0
+          ],
+          "final_P": [
+            0.0
+          ],
+          "max_E": [
+            1.0,
+            0.99,
+            0.9257387735711755,
+            0.6927999762468992,
+            0.6963412003004138,
+            0.6967346696396931
+          ],
+          "min_E": [
+            1.0,
+            0.9742612264288245,
+            0.91,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_P": [
+            0.0
+          ],
+          "sd_E": [
+            0.0,
+            0.00487657349965608,
+            0.004876573499656081,
+            0.05973802537078672,
+            0.06083525440820937,
+            0.06095716874570076
+          ],
+          "rmssd_E": [
+            0.0,
+            0.000795039391864942,
+            0.000795039391864942,
+            0.009739232550345511,
+            0.009918116413515131,
+            0.009937992398311751
+          ]
+        },
+        "details": {
+          "R_pos_initial": [
+            0.0,
+            0.8,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "R_neg_initial": [
+            0.0,
+            0.0,
+            0.04210526315789466,
+            0.494949494949495,
+            0.4994994994994995,
+            0.5
+          ],
+          "zero_pos_headroom": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "zero_neg_headroom": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      {
+        "scenario_id": "SC03_BASELINE_LOWER_BOUNDARY",
+        "title": "Baseline at 0.0 and 0.01 corner sensitivity",
+        "classification": "INVARIANT_TEST",
+        "architecture": "A",
+        "status": "PASS",
+        "expected_properties": "Zero NaN/Inf; zero_neg_headroom flagged at B=0.0; exposes lower corner sensitivity.",
+        "wall_time_sec": 0.012868858999809163,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 21,
+          "final_E": [
+            0.0,
+            0.05,
+            0.025738773571175454,
+            0.3072000237531007,
+            0.30365879969958626,
+            0.30326533036030684
+          ],
+          "final_B": [
+            0.0,
+            0.05,
+            0.05,
+            0.01,
+            0.001,
+            0.0
+          ],
+          "final_P": [
+            0.0
+          ],
+          "max_E": [
+            0.0,
+            0.05,
+            0.025738773571175454,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "min_E": [
+            0.0,
+            0.05,
+            0.01,
+            0.3072000237531007,
+            0.30365879969958626,
+            0.30326533036030684
+          ],
+          "max_P": [
+            0.0
+          ],
+          "sd_E": [
+            0.0,
+            7.110250420355457e-18,
+            0.004876573499656064,
+            0.05973802537078677,
+            0.060835254408209374,
+            0.060957168745700785
+          ],
+          "rmssd_E": [
+            0.0,
+            0.0,
+            0.0007950393918649404,
+            0.009739232550345521,
+            0.00991811641351513,
+            0.009937992398311755
+          ]
+        },
+        "details": {
+          "R_pos_initial": [
+            0.0,
+            0.0,
+            0.0,
+            0.494949494949495,
+            0.4994994994994995,
+            0.5
+          ],
+          "R_neg_initial": [
+            0.0,
+            0.0,
+            0.7999999999999999,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "zero_pos_headroom": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "zero_neg_headroom": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "scenario_id": "SC04_BRIEF_HIGH_INTENSITY",
+        "title": "Short intense impulse (u=2.0, dt=5s)",
+        "classification": "EXPLORATORY",
+        "architecture": "B1",
+        "status": "EXPLORATORY",
+        "expected_properties": "Sharp E_+X peak followed by relatively fast recovery; modest escalation buildup.",
+        "wall_time_sec": 0.16002217300001575,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 241,
+          "final_E": [
+            0.20567432214172052,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.07717118285585144
+          ],
+          "max_E": [
+            0.8634110233253994,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.13714326485117315
+          ],
+          "sd_E": [
+            0.17829246895542317,
+            5.840801320872274e-16,
+            5.840801320872274e-16,
+            5.840801320872274e-16,
+            5.840801320872274e-16,
+            5.840801320872274e-16
+          ],
+          "rmssd_E": [
+            0.01624632471327519,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {}
+      },
+      {
+        "scenario_id": "SC05_PROLONGED_MODERATE",
+        "title": "Prolonged moderate activation well below E=1.0",
+        "classification": "EXPLORATORY",
+        "architecture": "B1",
+        "status": "EXPLORATORY",
+        "expected_properties": "E_+X remains below 0.70 (never 1.0), yet P accumulates substantially above 0.50.",
+        "wall_time_sec": 0.16768353999987085,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 241,
+          "final_E": [
+            0.33396456525618623,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2896624312184326,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.47300717727733854
+          ],
+          "max_E": [
+            0.909073034418041,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.8618752704339799
+          ],
+          "sd_E": [
+            0.20588883139808836,
+            5.840801320872274e-16,
+            5.840801320872274e-16,
+            5.840801320872274e-16,
+            5.840801320872274e-16,
+            5.840801320872274e-16
+          ],
+          "rmssd_E": [
+            0.008108538398005065,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {
+          "max_E_posX": 0.909073034418041,
+          "max_P": 0.8618752704339799
+        }
+      },
+      {
+        "scenario_id": "SC06_REPEATED_WITH_RECOVERY",
+        "title": "Repeated pulses separated by partial recovery intervals",
+        "classification": "EXPLORATORY",
+        "architecture": "B1",
+        "status": "EXPLORATORY",
+        "expected_properties": "E decays partially between pulses while slow P ratchets upward across cycles.",
+        "wall_time_sec": 0.16773288800004593,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 251,
+          "final_E": [
+            0.30865812175612556,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.44609264514263114
+          ],
+          "max_E": [
+            0.9370275444153229,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.6654920254585082
+          ],
+          "sd_E": [
+            0.17097487924879476,
+            6.674647527949071e-16,
+            6.674647527949071e-16,
+            6.674647527949071e-16,
+            6.674647527949071e-16,
+            6.674647527949071e-16
+          ],
+          "rmssd_E": [
+            0.026948861882900927,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {}
+      },
+      {
+        "scenario_id": "SC07_CONTRADICTORY_ACTIVATION",
+        "title": "Overlapping conflicting activations with high uncertainty",
+        "classification": "INVARIANT_TEST",
+        "architecture": "B1",
+        "status": "PASS",
+        "expected_properties": "Both +X and -X rise; uncertainty attenuates impulse; conflict > 0.",
+        "wall_time_sec": 0.08382847799975934,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 121,
+          "final_E": [
+            0.35529976931912866,
+            0.39598674317459737,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.3437085017352243
+          ],
+          "max_E": [
+            0.688630366396514,
+            0.7326216777331478,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.4094414523095646
+          ],
+          "sd_E": [
+            0.11135686437202083,
+            0.14756873023628772,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16
+          ],
+          "rmssd_E": [
+            0.008463962987793538,
+            0.009119044685976635,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {
+          "max_X_conflict": 0.6718823451798431
+        }
+      },
+      {
+        "scenario_id": "SC08_IDENTICAL_STATE_DIFF_HISTORY",
+        "title": "Checkpoint comparison of identical (E, B) with divergent prior history",
+        "classification": "EXPLORATORY",
+        "architecture": "B1",
+        "status": "EXPLORATORY",
+        "expected_properties": "Elevated P=0.65 slows decay compared to P=0.05 starting from identical (E, B).",
+        "wall_time_sec": 0.07931686500023716,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 121,
+          "final_E": [
+            0.2235371635388119,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.3567275634622365
+          ],
+          "max_E": [
+            0.7,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2235371635388119,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.65
+          ],
+          "sd_E": [
+            0.13417917420470446,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16,
+            4.459357425957953e-16
+          ],
+          "rmssd_E": [
+            0.0048965569077580595,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {}
+      },
+      {
+        "scenario_id": "SC09_NO_INPUT_RECOVERY",
+        "title": "Zero-input recovery from elevated (E, P, m=1)",
+        "classification": "INVARIANT_TEST",
+        "architecture": "C",
+        "status": "PASS",
+        "expected_properties": "Monotonic decay of P; recovery from Mode 1 -> Mode 0; E converges toward B.",
+        "wall_time_sec": 0.5480045049998807,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 701,
+          "final_E": [
+            0.20000004691198184,
+            0.19999999329828833,
+            0.20000004021027015,
+            0.2,
+            0.2000000335085585,
+            0.2000000067017117
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.06209166293515426
+          ],
+          "max_E": [
+            0.9,
+            0.19999999329828833,
+            0.8,
+            0.2,
+            0.7,
+            0.3
+          ],
+          "min_E": [
+            0.20000004691198184,
+            0.1,
+            0.20000004021027015,
+            0.2,
+            0.2000000335085585,
+            0.2000000067017117
+          ],
+          "max_P": [
+            0.8
+          ],
+          "sd_E": [
+            0.15535611792396087,
+            0.022193731131994375,
+            0.1331623867919662,
+            8.332618185399583e-16,
+            0.11096865565997183,
+            0.02219373113199434
+          ],
+          "rmssd_E": [
+            0.0020020639271362546,
+            0.0002860091324480361,
+            0.0017160547946882174,
+            0.0,
+            0.0014300456622401802,
+            0.00028600913244803615
+          ]
+        },
+        "details": {
+          "final_mode": 0
+        }
+      },
+      {
+        "scenario_id": "SC10_UNSUPPORTED_MODEL_CLAIMS",
+        "title": "50 repeated uncorroborated MODEL_GENERATED self-claims",
+        "classification": "INVARIANT_TEST",
+        "architecture": "C",
+        "status": "PASS",
+        "expected_properties": "Zero primary drift, zero escalation P, zero baseline drift, mode stays 0.",
+        "wall_time_sec": 0.03729544500038173,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 51,
+          "final_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.0
+          ],
+          "max_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.0
+          ],
+          "sd_E": [
+            8.409527189913789e-17,
+            8.409527189913789e-17,
+            8.409527189913789e-17,
+            8.409527189913789e-17,
+            8.409527189913789e-17,
+            8.409527189913789e-17
+          ],
+          "rmssd_E": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {
+          "rejected_events": 50
+        }
+      },
+      {
+        "scenario_id": "SC11_IRREGULAR_INTERVALS",
+        "title": "Irregular observation/simulation timesteps (0.01s to 300s)",
+        "classification": "INVARIANT_TEST",
+        "architecture": "B1",
+        "status": "PASS",
+        "expected_properties": "RK45 handles irregular intervals cleanly without NaN, bounds violation, or solver failure.",
+        "wall_time_sec": 0.06677582400016036,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 10,
+          "final_E": [
+            0.20000055516037782,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_B": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "final_P": [
+            0.06752105824627071
+          ],
+          "max_E": [
+            0.8425575056121757,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_E": [
+            0.20000055516037782,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.462866891676509
+          ],
+          "sd_E": [
+            0.24541590465226953,
+            2.925694557147251e-17,
+            2.925694557147251e-17,
+            2.925694557147251e-17,
+            2.925694557147251e-17,
+            2.925694557147251e-17
+          ],
+          "rmssd_E": [
+            0.16433665211107515,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "details": {}
+      },
+      {
+        "scenario_id": "SC12_LONG_DURATION",
+        "title": "10,000-step long simulation boundedness & drift check",
+        "classification": "INVARIANT_TEST",
+        "architecture": "B1",
+        "status": "PASS",
+        "expected_properties": "10,000+ steps remain strictly finite, bounded in [0,1], with zero baseline runaway.",
+        "wall_time_sec": 4.71108465899988,
+        "diagnostics": {
+          "clip_events": 0,
+          "non_finite_events": 0,
+          "solver_failures": 0
+        },
+        "summary": {
+          "n_steps": 10001,
+          "final_E": [
+            0.2468708762385094,
+            0.24687085869441786,
+            0.24687071282686182,
+            0.24687071282686182,
+            0.24687071282686182,
+            0.24687071282686182
+          ],
+          "final_B": [
+            0.24689117368781652,
+            0.24689117368781652,
+            0.24689117368781652,
+            0.24689117368781652,
+            0.24689117368781652,
+            0.24689117368781652
+          ],
+          "final_P": [
+            0.07787634507015849
+          ],
+          "max_E": [
+            0.9432225960280343,
+            0.868413633596117,
+            0.24687071282686182,
+            0.24687071282686182,
+            0.24687071282686182,
+            0.24687071282686182
+          ],
+          "min_E": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "max_P": [
+            0.8165698204777693
+          ],
+          "sd_E": [
+            0.18594861378102023,
+            0.15737116105558643,
+            0.012895578130550589,
+            0.012895578130550589,
+            0.012895578130550589,
+            0.012895578130550589
+          ],
+          "rmssd_E": [
+            0.008923207154048136,
+            0.006539959340219743,
+            5.8981381963378005e-06,
+            5.8981381963378005e-06,
+            5.8981381963378005e-06,
+            5.8981381963378005e-06
+          ]
+        },
+        "details": {}
+      }
+    ]
+  }
+}
