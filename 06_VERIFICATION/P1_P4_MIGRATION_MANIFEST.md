@@ -1,15 +1,15 @@
-# P1–P4 Engine Import Manifest
+# P1–P4 Engine, Test, Configuration, and Result Import Manifest
 
-**Source repository:** `CapAhabb/Emo_strict_audit_-_fix`  
-**Source branch:** `bio-atlas-spatial-architecture`  
-**Source commit:** `6b5530e5a925d56d344816bb7f35c21628e465bd`  
-**Source tree:** `50e328ed5b9f429922c37e594b4e45c7b0cccb12`
+**Source:** `CapAhabb/Emo_strict_audit_-_fix`  
+**Branch:** `bio-atlas-spatial-architecture`  
+**Commit:** `6b5530e5a925d56d344816bb7f35c21628e465bd`  
+**Tree:** `50e328ed5b9f429922c37e594b4e45c7b0cccb12`
 
-Files were copied from the exact source commit without intentional transformation. Source and destination Git blob SHA-1 values were compared through recursive tree inspection.
+Source and destination Git blob SHA-1 identifiers were compared using complete recursive trees. Every listed source path has a destination path with the same blob SHA-1.
 
-**Result:** 32/32 files have matching source and destination Git blob SHA-1 values.
+**Verified files:** 51/51.
 
-| Source path | Destination path | Source/destination Git blob SHA-1 | Result |
+| Source path | Destination path | Source Git blob SHA-1 | Result |
 |---|---|---|---|
 | `emo-ai-chronological/README.md` | `02_ENGINE/P1_P4/README.md` | `fbfdac1e5080f2dc9e5a348e1b4f370bb7c9b158` | MATCH |
 | `emo-ai-chronological/pyproject.toml` | `02_ENGINE/P1_P4/pyproject.toml` | `b3e5f59ab415811a91d1d7abd4feb2f1ba4e2670` | MATCH |
@@ -43,7 +43,30 @@ Files were copied from the exact source commit without intentional transformatio
 | `emo-ai-chronological/tests/test_provenance.py` | `02_ENGINE/P1_P4/tests/test_provenance.py` | `56a4b31be58776f7ded9a3f8bd1dc84eba3fc3a7` | MATCH |
 | `emo-ai-chronological/tests/test_state_integrity.py` | `02_ENGINE/P1_P4/tests/test_state_integrity.py` | `59cde314d77f97c890dcde05a539e53f6b5dde10` | MATCH |
 | `emo-ai-chronological/tests/test_stateful_sequences.py` | `02_ENGINE/P1_P4/tests/test_stateful_sequences.py` | `36e6af6ba73150f75a1493fa8cad5fcfbfb8aa03` | MATCH |
+| `emo-ai-chronological/configs/baseline.yaml` | `02_ENGINE/P1_P4/configs/baseline.yaml` | `c915bf0ee554a9b96e2d60f01af2a0dd93fe7cde` | MATCH |
+| `emo-ai-chronological/configs/escalation_axis.yaml` | `02_ENGINE/P1_P4/configs/escalation_axis.yaml` | `9aae6b3946aa15d646d441952b1f88799f4f6c2b` | MATCH |
+| `emo-ai-chronological/configs/escalation_directional.yaml` | `02_ENGINE/P1_P4/configs/escalation_directional.yaml` | `d095bf3ca571bc144ad45a14dcab895713977aad` | MATCH |
+| `emo-ai-chronological/configs/escalation_global.yaml` | `02_ENGINE/P1_P4/configs/escalation_global.yaml` | `ffd2c4d00ce4b1673f00221b9e3a25294491db0b` | MATCH |
+| `emo-ai-chronological/configs/escalation_hybrid.yaml` | `02_ENGINE/P1_P4/configs/escalation_hybrid.yaml` | `baaa9e32de563eecca2752adc4a29173d4946b5e` | MATCH |
+| `emo-ai-chronological/configs/experiments/directive_003.yaml` | `02_ENGINE/P1_P4/configs/experiments/directive_003.yaml` | `2cf794101f357d1715985c0eb0d41cd26e32db7e` | MATCH |
+| `emo-ai-chronological/results/counterexamples/ce_stiff_euler_clipping.json` | `02_ENGINE/P1_P4/results/counterexamples/ce_stiff_euler_clipping.json` | `b6f25926a404ea8bc31cedfdc45de0e2a77f8d51` | MATCH |
+| `emo-ai-chronological/results/counterexamples/ce_unfiltered_self_reinforcement.json` | `02_ENGINE/P1_P4/results/counterexamples/ce_unfiltered_self_reinforcement.json` | `0a515f1dd0ec866e86f4a193517b70390bccb841` | MATCH |
+| `emo-ai-chronological/results/metrics/20261218T014733Z_951911_scenarios.json` | `02_ENGINE/P1_P4/results/metrics/20261218T014733Z_951911_scenarios.json` | `cca9b9fafd648121725ba960fde88d5084127497` | MATCH |
+| `emo-ai-chronological/results/metrics/20261218T014856Z_ec2873_history_experiment.json` | `02_ENGINE/P1_P4/results/metrics/20261218T014856Z_ec2873_history_experiment.json` | `65743f4a3cffa5d3284b83bdb48202b1b36aba9b` | MATCH |
+| `emo-ai-chronological/results/metrics/20261218T014941Z_1b6dae_timestep_analysis.json` | `02_ENGINE/P1_P4/results/metrics/20261218T014941Z_1b6dae_timestep_analysis.json` | `e4585bf420149e179fc0d0df51d2d6708f24b47c` | MATCH |
+| `emo-ai-chronological/results/metrics/20261218T015036Z_5cd3b6_sensitivity_identifiability.json` | `02_ENGINE/P1_P4/results/metrics/20261218T015036Z_5cd3b6_sensitivity_identifiability.json` | `61921d80dfbf0df1fb4f905e7cb07d31845f09d2` | MATCH |
+| `emo-ai-chronological/results/metrics/20261218T015430Z_8a9eb9_architecture_comparison.json` | `02_ENGINE/P1_P4/results/metrics/20261218T015430Z_8a9eb9_architecture_comparison.json` | `5fff8cb8f0254e87871f047350661a08124f27b4` | MATCH |
+| `emo-ai-chronological/results/metrics/d002_feedback_stability.json` | `02_ENGINE/P1_P4/results/metrics/d002_feedback_stability.json` | `dcbcc69a0082c4ad4fb6755de942aee10ddc8f12` | MATCH |
+| `emo-ai-chronological/results/metrics/d002_identifiability_2x2.json` | `02_ENGINE/P1_P4/results/metrics/d002_identifiability_2x2.json` | `db7445e171411f87227fc3ea126b982b8a8e3679` | MATCH |
+| `emo-ai-chronological/results/metrics/d003_exp_a_initial_conditions.json` | `02_ENGINE/P1_P4/results/metrics/d003_exp_a_initial_conditions.json` | `3429aeb0f594934f53d82be6e941a0f991ca3280` | MATCH |
+| `emo-ai-chronological/results/metrics/d003_exp_b_stability_surface.json` | `02_ENGINE/P1_P4/results/metrics/d003_exp_b_stability_surface.json` | `92c7794489e727a2e4ccb49640952d32bf290911` | MATCH |
+| `emo-ai-chronological/results/metrics/d003_exp_c_protocol_opt.json` | `02_ENGINE/P1_P4/results/metrics/d003_exp_c_protocol_opt.json` | `13405e32447bf000dd40cc9da8df6340e3ed2bdc` | MATCH |
+| `emo-ai-chronological/results/metrics/d003_exp_d_identifiability_levels.json` | `02_ENGINE/P1_P4/results/metrics/d003_exp_d_identifiability_levels.json` | `d0e1cd5828db6d328093c24dbea03457fb651abf` | MATCH |
 
-## Scope and limitations
+## Scope
 
-This batch contains the engine package source, its test suite, README, and dependency declarations. It does not yet include all experiment configurations, metrics, audit reports, P5–P7, P8, wrapper, or observatory material. No tests were executed in the destination repository as part of this transfer. Matching Git blob SHA-1 values establish content identity for the listed files, not correctness, test success, or scientific validity.
+This batch includes the P1–P4 package README, dependency declarations, Python engine modules, test modules, YAML configurations, counterexamples, and JSON metrics. Binary plots and the broader audit-report corpus are not included in this batch.
+
+## Verification boundary
+
+Matching Git blob SHA-1 values establish identical content for the listed files. They do not establish test success, runtime compatibility, correctness, scientific validity, or that the reported engine digest corresponds to this exact commit. No destination test suite was executed as part of this migration.
