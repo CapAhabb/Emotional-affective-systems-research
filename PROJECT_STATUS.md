@@ -1,7 +1,7 @@
 # Project Status
 
 **Status date:** 2026-12-23  
-**State:** Initial consolidation; migration and verification in progress.
+**State:** Initial consolidation active; origin-document migration verified; implementation migration pending.
 
 ## Current canonical design boundary
 
@@ -17,7 +17,7 @@ This is the current design boundary. Conformance of each extant implementation a
 
 | Area | Known source state | ASRE migration state |
 |---|---|---|
-| Original concept | `emo-echo-complete` contains original concept/specification lineage | Not yet migrated or revalidated |
+| Original concept | `emo-echo-complete` contains original concept/specification lineage | Four origin text files imported byte-identically; PDF master specification remains source-linked, not yet migrated |
 | P1–P4 engine | Reported baseline short SHA `d0cd3b7bd3708a5c` | Exact full hash and source content require re-verification |
 | P5–P7 | Separate source branch exists | Keep separate; migration pending |
 | P8 | Separate branch descends from P5–P7 | Keep separate; migration and acceptance pending |
@@ -25,6 +25,10 @@ This is the current design boundary. Conformance of each extant implementation a
 | Neural Observatory | Visualization application/specification exists | Migrate separately; visualization is not validated neural localization |
 | Gate A | BLOCKED in recorded project state | Remains BLOCKED |
 | Decision 9 | HOLD in recorded project state | Remains HOLD |
+
+## Verified migration completed
+
+Four text files from `CapAhabb/emo-echo-complete` at commit `19c68fa5eee14d3774e8e27d04ee0a50feaebed1` were imported under `99_HISTORICAL_REFERENCE/EMO_ECHO_ORIGIN/`. Source and destination Git blob SHA-1 values match for all four, and a direct source/destination content comparison returned byte-identical for each. See [migration manifest](06_VERIFICATION/MIGRATION_MANIFEST.md).
 
 ## Known audit findings to preserve and revalidate
 
