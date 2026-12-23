@@ -1,0 +1,23 @@
+{
+  "counterexample_id": "CE02_STIFF_EULER_INSTABILITY",
+  "reproducibility": {
+    "python_version": "3.11.2",
+    "git_commit": "no_git_repo",
+    "engine_sha256": "096d6884971c27a2",
+    "spec_version": "0.1-audit-aligned",
+    "dependencies": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "hypothesis": "6.177.1",
+      "pytest": "8.4.2",
+      "SALib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "dt": 1.0,
+  "lambda_0": 2.5,
+  "kappa_0": 4.0,
+  "clip_events": 10,
+  "finding": "Explicit Euler with lambda*dt=2.5 > 2 overshoots [0,1] bounds and triggers clipping artifacts."
+}
