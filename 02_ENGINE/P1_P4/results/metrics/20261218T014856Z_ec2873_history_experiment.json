@@ -1,0 +1,174 @@
+{
+  "experiment_name": "history_experiment",
+  "timestamp_utc": "20261218T014856Z",
+  "reproducibility": {
+    "python_version": "3.11.2",
+    "git_commit": "no_git_repo",
+    "engine_sha256": "5131031b660c6368",
+    "spec_version": "0.1-audit-aligned",
+    "dependencies": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "hypothesis": "6.177.1",
+      "pytest": "8.4.2",
+      "SALib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "results": {
+    "subject_a_vs_b": {
+      "A": {
+        "E_at_t0": 0.5174504179453528,
+        "B_at_t0": 0.2,
+        "checkpoint_max_diff_E": 1.30018440458457e-09,
+        "checkpoint_max_diff_B": 0.0,
+        "P_A_at_t0": [
+          0.0
+        ],
+        "P_B_at_t0": [
+          0.0
+        ],
+        "mode_A_at_t0": 0,
+        "mode_B_at_t0": 0,
+        "E_A_after_40s_decay": 0.24296224206791897,
+        "E_B_after_40s_decay": 0.24296224224387994,
+        "decay_divergence_at_40s": 1.7596096801852923e-10,
+        "probe_peak_A": 0.7604455772748967,
+        "probe_peak_B": 0.7604455772894858,
+        "probe_peak_divergence": 1.4589107699691795e-11,
+        "max_future_trajectory_divergence": 1.30018440458457e-09,
+        "final_E_diff_at_120s": 4.867772851468999e-13
+      },
+      "B1": {
+        "E_at_t0": 0.8158672084789268,
+        "B_at_t0": 0.2,
+        "checkpoint_max_diff_E": 3.481890331613613e-10,
+        "checkpoint_max_diff_B": 0.0,
+        "P_A_at_t0": [
+          0.16361108927269222
+        ],
+        "P_B_at_t0": [
+          0.7181716140511988
+        ],
+        "mode_A_at_t0": 0,
+        "mode_B_at_t0": 0,
+        "E_A_after_40s_decay": 0.344228946190973,
+        "E_B_after_40s_decay": 0.49011847602994346,
+        "decay_divergence_at_40s": 0.14588952983897047,
+        "probe_peak_A": 0.8827134661936499,
+        "probe_peak_B": 0.9546165497028913,
+        "probe_peak_divergence": 0.07190308350924146,
+        "max_future_trajectory_divergence": 0.18206607905311267,
+        "final_E_diff_at_120s": 0.10191021699109243
+      },
+      "B2": {
+        "E_at_t0": 0.8158672084789268,
+        "B_at_t0": 0.2,
+        "checkpoint_max_diff_E": 3.481890331613613e-10,
+        "checkpoint_max_diff_B": 0.0,
+        "P_A_at_t0": [
+          0.16361108927269222,
+          0.0,
+          0.0
+        ],
+        "P_B_at_t0": [
+          0.7181716140511988,
+          0.0,
+          0.0
+        ],
+        "mode_A_at_t0": 0,
+        "mode_B_at_t0": 0,
+        "E_A_after_40s_decay": 0.344228946190973,
+        "E_B_after_40s_decay": 0.49011847602994346,
+        "decay_divergence_at_40s": 0.14588952983897047,
+        "probe_peak_A": 0.8827134661936499,
+        "probe_peak_B": 0.9546165497028913,
+        "probe_peak_divergence": 0.07190308350924146,
+        "max_future_trajectory_divergence": 0.18206607905311267,
+        "final_E_diff_at_120s": 0.10191021699109243
+      },
+      "B3": {
+        "E_at_t0": 0.8158672084789268,
+        "B_at_t0": 0.2,
+        "checkpoint_max_diff_E": 3.481890331613613e-10,
+        "checkpoint_max_diff_B": 0.0,
+        "P_A_at_t0": [
+          0.16361108927269222,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "P_B_at_t0": [
+          0.7181716140511988,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mode_A_at_t0": 0,
+        "mode_B_at_t0": 0,
+        "E_A_after_40s_decay": 0.344228946190973,
+        "E_B_after_40s_decay": 0.49011847602994346,
+        "decay_divergence_at_40s": 0.14588952983897047,
+        "probe_peak_A": 0.8827134661936499,
+        "probe_peak_B": 0.9546165497028913,
+        "probe_peak_divergence": 0.07190308350924146,
+        "max_future_trajectory_divergence": 0.18206607905311267,
+        "final_E_diff_at_120s": 0.10191021699109243
+      },
+      "C": {
+        "E_at_t0": 0.8948860967786785,
+        "B_at_t0": 0.2,
+        "checkpoint_max_diff_E": 5.467293284766583e-12,
+        "checkpoint_max_diff_B": 0.0,
+        "P_A_at_t0": [
+          0.22320172118889403
+        ],
+        "P_B_at_t0": [
+          0.778019960127515
+        ],
+        "mode_A_at_t0": 0,
+        "mode_B_at_t0": 1,
+        "E_A_after_40s_decay": 0.38564916913338193,
+        "E_B_after_40s_decay": 0.6560895744556315,
+        "decay_divergence_at_40s": 0.2704404053222496,
+        "probe_peak_A": 0.8987023978186187,
+        "probe_peak_B": 0.9838262925739784,
+        "probe_peak_divergence": 0.08512389475535964,
+        "max_future_trajectory_divergence": 0.28776112047370495,
+        "final_E_diff_at_120s": 0.26883708905331954
+      }
+    },
+    "b1_drive_ablations": {
+      "full_B1": {
+        "max_E_posX": 0.9608029002253479,
+        "final_P": 0.7181735959132642,
+        "max_P": 0.7534866622610464
+      },
+      "no_threshold": {
+        "max_E_posX": 0.9674874970616992,
+        "final_P": 0.8186727951963938,
+        "max_P": 0.8589274730325108
+      },
+      "no_shock": {
+        "max_E_posX": 0.9569805361122945,
+        "final_P": 0.6715267203402164,
+        "max_P": 0.7045461292472329
+      },
+      "no_coincidence": {
+        "max_E_posX": 0.9608029002253479,
+        "final_P": 0.7181735959132642,
+        "max_P": 0.7534866622610464
+      },
+      "prolonged_moderate_check": {
+        "max_E_posX": 0.9555459425237988,
+        "final_P": 0.8988063393243456,
+        "max_P": 0.8988063393243456
+      }
+    }
+  }
+}
