@@ -2,9 +2,14 @@
 
 All notable changes to the consolidated ASRE repository are recorded here. Entries describe repository changes and do not certify scientific validity or release readiness.
 
-## 2026-12-23 — Initial consolidation baseline
+## 2026-12-23 — Consolidation and migration
 
-- Established ASRE repository identity and research scope.
-- Added project status, canonical model boundary, source register, migration plan, integrity policy, and development/authorization rules.
-- Recorded known source repositories and branch-placement distinctions.
-- No source engine, workstream implementation, or historical audit package is certified as migrated by this initial documentation baseline.
+- Established ASRE identity, canonical model boundary, project status, source register, migration plan, and integrity/authorization policies.
+- Preserved four original Emo-AI origin documents under `99_HISTORICAL_REFERENCE/EMO_ECHO_ORIGIN/` with byte-identical verification.
+- Imported P1–P4 engine, tests, configurations, counterexamples, metrics, research scripts, and selected audit reports with Git blob SHA-1 verification.
+- Imported P5–P7 and P8 as distinct branch-specific overlays, preserving their source branch relationship.
+- Imported wrapper implementation and tests from source `main`, with explicit correction of the `test-wrapper` branch placement.
+- Imported Neural Observatory application source and specifications as a separate visualization component.
+- Preserved prior project-control documents and additional P5/P8 audit reports in historical/verification areas.
+- Recorded migration manifests covering 157 imported text files with matching source/destination Git blob SHA-1 identifiers.
+- No tests, package installation, application build, or runtime integration validation were performed in ASRE. No source repositories or branches were altered or deprecated.
