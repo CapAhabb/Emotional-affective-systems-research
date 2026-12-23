@@ -14,7 +14,7 @@ pillow==13.0.0
 pluggy==1.7.0
 Pygments==2.21.0
 pyparsing==3.3.4
-pytest==8.4.2
+pytest==9.0.3
 python-dateutil==4.0.0
 PyYAML==6.0.5
 SALib==1.6.0
