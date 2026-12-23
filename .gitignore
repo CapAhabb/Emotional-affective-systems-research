@@ -30,7 +30,6 @@ build/
 .nuxt/
 .svelte-kit/
 coverage/
-bun.lockb
 
 # IDEs and operating systems
 .vscode/
@@ -58,4 +57,3 @@ temp/
 .backups/
 
 # Research outputs (retain source data and documented results)
-__pycache__/
