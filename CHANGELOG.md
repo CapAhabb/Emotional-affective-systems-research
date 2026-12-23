@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 — Project boundary and priority decision
+
+- Published `00_PROJECT_CONTROL/EMO-DIR-RECON-002_PROJECT-BOUNDARY-AND-PRIORITY.md` as a ratified governance decision: Emo-AI core is the active priority; Rescue Me AI is a downstream application stage within the Emo-AI project lineage; Lake Command is independent and deferred, with existing materials preserved.
+- Explicitly prohibited premature Rescue Me implementation, Lake Command scope coupling, and any use of affective inference to suppress or delay deterministic safety escalation. No engine, dataset, or application implementation was authorized by this governance-only change.
+
 ## 2026-12-23 — Governance publication
 
 - Published `00_PROJECT_CONTROL/EMO-DIR-RECON-001_NOTATION-ENGINE-IDENTITY-RECONCILIATION.md` as the corrected read-only reconciliation record. It documents the P1–P4 byte-identity finding, V2 notation conflicts, `κ` consistency audit, historical P8 naming collision, and deferred change register.
