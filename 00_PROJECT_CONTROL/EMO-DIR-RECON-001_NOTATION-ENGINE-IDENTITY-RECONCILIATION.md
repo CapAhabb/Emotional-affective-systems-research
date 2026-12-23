@@ -56,7 +56,7 @@ A reported scan of the 447-line `01_ARCHITECTURE/EMO_AI_MASTER_DETAIL_SPECIFICAT
 | V2 location | Existing text/state | Classification |
 |---|---|---|
 | §4.1 line 148: `P` = “Input or perturbation” | Conflicts with established `P(t)` = escalation state/pressure | Direct conflict |
-| §4.1 line 147: `κ` = “Persistence or stiffness-related parameters” | Conflicts with `κ) = input sensitivity/gain; `λ` controls recovery/decay | Direct conflict |
+| §4.1 line 147: `κ` = “Persistence or stiffness-related parameters” | Conflicts with `κ` = input sensitivity/gain; `λ` controls recovery/decay | Direct conflict |
 | §4.1 line 146: `λ` = “Decay-related parameters” | Broadly correct but omits recovery toward `B_i` and escalation modulation | Precision gap |
 | §4.1 table omissions | No entries for `u(t)`, `a`, `m(t)`, or `β_{ij}` | Omission |
 | §§2.1/2.3: `E,B,D` | Aligned with P1–P4 and non-cancellation invariant | No conflict |
@@ -84,9 +84,9 @@ The reported scan found no additional mathematical-symbol occurrences of `P`, `�
 
 ### 3.2 Equations, configurations, and research documents — VERIFIED FINDING
 
-- `MATHEMATICAL_SPECIFICATION.md`: labels `κ_{i,0}) input sensitivity and uses it in `u_i(t)(1-E_i(t))); documents BOUNDED_HILL defaults `delta_kappa_max=0.60`, `k_sat_kappa=0.25`, `hill_n=1.0`, and Arch C scale 1.40.
+- `MATHEMATICAL_SPECIFICATION.md`: labels `κ_{i,0}` as input sensitivity and uses it in `u_i(t)(1-E_i(t))`; documents BOUNDED_HILL defaults `delta_kappa_max=0.60`, `k_sat_kappa=0.25`, `hill_n=1.0`, and Arch C scale 1.40.
 - `FEEDBACK_STABILITY_ANALYSIS.md`: distinguishes `m_λ` (recovery half-time) from `m_κ` (steady-state gain without extending post-input persistence).
-- `PARAMETER_IDENTIFIABILITY_ANALYSIS.md`: treats `κ_0), `m_κ`, `δ_{κ,max}), and `K_κ` as input-gain parameters.
+- `PARAMETER_IDENTIFIABILITY_ANALYSIS.md`: treats `κ_0`, `m_κ`, `δ_{κ,max}`, and `K_κ` as input-gain parameters.
 - `EXCITATION_PROTOCOL_DESIGN.md` and experiment reports: use `κ` for onset slope and steady gain.
 - `02_ENGINE/P1_P4/configs/*.yaml`: locked runtime defaults include `kappa_0=0.20), `delta_kappa_max=0.60), `k_sat_kappa=0.25), `mod_kappa=1.5), and mode-1 scale 1.40.
 - `directive_003.yaml`: contains experiment-specific sweeps, including `kappa_0=0.30), `delta_kappa_max=0.45), and `k_sat_kappa=0.20) (including a 0.45 / hill-n 2.0 recommendation).
@@ -96,7 +96,7 @@ The reported scan found no additional mathematical-symbol occurrences of `P`, `�
 
 ### 3.3 Minor discrepancies — VERIFIED FINDING; OPEN DECISION
 
-1. **Domain boundary:** Mathematical specification says `κ_{i,0}>0`; runtime validation accepts `κ_{i,0}=0) and rejects only negative values. The exact primary step remains numerically safe at zero when `λ>0`. Whether permanently insensitive coordinates are architecturally permitted is a design decision. Keep open; do not silently alter either side.
+1. **Domain boundary:** Mathematical specification says `κ_{i,0}>0`; runtime validation accepts `κ_{i,0}=0` and rejects only negative values. The exact primary step remains numerically safe at zero when `λ>0`. Whether permanently insensitive coordinates are architecturally permitted is a design decision. Keep open; do not silently alter either side.
 2. **Historical experiment values vs. runtime defaults:** Earlier reports/experiments use `delta_kappa_max=0.45` and `k_sat_kappa=0.20` (and a separate hill-n 2.0 sweep); locked runtime defaults use 0.60, 0.25, and hill-n 1.0. These are different experiment/default regimes, not a semantic contradiction.
 
 ## 4. Historical P8 naming collision — VERIFIED FINDING
@@ -182,7 +182,7 @@ for label, root in [
 | Phase | Target | Deferred work |
 |---|---|---|
 | Publication | `00_PROJECT_CONTROL/EMO-DIR-RECON-001_NOTATION-ENGINE-IDENTITY-RECONCILIATION.md` and `CHANGELOG.md` | Publish this read-only governance record and log its publication. This is not an implementation milestone. |
-| 1 — Notation | `01_ARCHITECTURE/EMO_AI_MASTER_DETAIL_SPECIFICATION_V2.md` | In §4.1, replace **only the erroneous “P = input or perturbation” table entry** with the canonical `u(t)) validated-effective-impulse entry. Separately add the correct `P(t)) escalation-state/pressure entry. Add `a), `m(t)), and `β_{ij}); define `κ) as input sensitivity/gain; clarify `λ) as recovery/decay toward `B_i`; cross-reference the historical P8 label collision. **This is not a global replacement of every occurrence of P.** |
+| 1 — Notation | `01_ARCHITECTURE/EMO_AI_MASTER_DETAIL_SPECIFICATION_V2.md` | In §4.1, replace **only the erroneous “P = input or perturbation” table entry** with the canonical `u(t)` validated-effective-impulse entry. Separately add the correct `P(t)` escalation-state/pressure entry. Add `a`, `m(t)`, and `β_{ij}`; define `κ` as input sensitivity/gain; clarify `λ` as recovery/decay toward `B_i`; cross-reference the historical P8 label collision. **This is not a global replacement of every occurrence of P.** |
 | 1 — Open specification decision | P1–P4 mathematical specification and `primary_dynamics.py`; mirror decision in P5–P7 specification | Decide explicitly whether zero-gain coordinates are permitted. Until decided, preserve spec `>0` and runtime `>=0` as a documented open discrepancy. No silent code change. |
 | 2 — Identity records | `PROJECT_STATUS.md` | Record the reported P1–P4 byte-identity result and digest while keeping migration acceptance, runtime verification, and integration open. |
 | 2 — Identity records | `02_ENGINE/P1_P4/IMPORT_NOTES.md`, `06_VERIFICATION/P1_P4_MIGRATION_MANIFEST.md` | Optionally append the aggregate fingerprint and full SHA-256 without altering existing SHA-1 manifest columns. |
@@ -198,7 +198,7 @@ for label, root in [
 | P1–P4 identity | Accept as reported byte-identity finding only; not migration acceptance |
 | V2 `P` / `κ` conflicts | Accept findings |
 | Full P1–P4 `κ` consistency audit | Accept as reported finding |
-| `κ) domain discrepancy | Keep open; explicit design decision required |
+| `κ` domain discrepancy | Keep open; explicit design decision required |
 | Historical P8 label collision | Accept; preserve both historical names and lineages |
 | P5–P7 / P8 overlay integration | Unverified; keep open |
 | Proposed notation corrections | Approved for subsequent change control only |
