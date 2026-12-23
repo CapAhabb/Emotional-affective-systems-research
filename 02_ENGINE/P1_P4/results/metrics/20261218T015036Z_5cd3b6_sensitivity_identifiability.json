@@ -1,0 +1,122 @@
+{
+  "experiment_name": "sensitivity_identifiability",
+  "timestamp_utc": "20261218T015036Z",
+  "reproducibility": {
+    "python_version": "3.11.2",
+    "git_commit": "no_git_repo",
+    "engine_sha256": "5131031b660c6368",
+    "spec_version": "0.1-audit-aligned",
+    "dependencies": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "hypothesis": "6.177.1",
+      "pytest": "8.4.2",
+      "SALib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "results": {
+    "n_sobol_evaluations": 576,
+    "sobol_E_auc": {
+      "lambda_0": {
+        "S1": 0.5724351523737451,
+        "ST": 0.6001572186225599
+      },
+      "kappa_0": {
+        "S1": 0.07849630685282798,
+        "ST": 0.1557318182652843
+      },
+      "alpha_up": {
+        "S1": 0.0615164386020248,
+        "ST": 0.0992267770094719
+      },
+      "alpha_down": {
+        "S1": 0.011758145775564287,
+        "ST": 0.017524126082832877
+      },
+      "theta_rel": {
+        "S1": -0.003219357024102653,
+        "ST": 0.030753309962711542
+      },
+      "mod_lambda": {
+        "S1": 0.16646943319869514,
+        "ST": 0.1318067283377705
+      },
+      "mod_kappa": {
+        "S1": 0.011042944928529549,
+        "ST": 0.01148653272349193
+      }
+    },
+    "sobol_max_P": {
+      "lambda_0": {
+        "S1": 0.031110919189387957,
+        "ST": 0.032924203398767
+      },
+      "kappa_0": {
+        "S1": 0.061956596580581245,
+        "ST": 0.06946056739606989
+      },
+      "alpha_up": {
+        "S1": 0.5688067355687056,
+        "ST": 0.6097795801316828
+      },
+      "alpha_down": {
+        "S1": 0.05141663956223402,
+        "ST": 0.08198884816597884
+      },
+      "theta_rel": {
+        "S1": 0.13261915950680375,
+        "ST": 0.2015226580485844
+      },
+      "mod_lambda": {
+        "S1": 0.018353224274148608,
+        "ST": 0.005233474665709916
+      },
+      "mod_kappa": {
+        "S1": 0.016178649316869135,
+        "ST": 0.0059392148478233315
+      }
+    },
+    "identifiability": {
+      "observable": "E_+X(t) only (P latent)",
+      "jacobian_singular_values": [
+        1.3785571684109652,
+        0.4024793765557921,
+        0.08033124416224267,
+        0.046110026474646106,
+        0.015689293634714357,
+        0.003415001350046824,
+        0.0016459786289795592
+      ],
+      "condition_number": 837.5304175520282,
+      "collinear_pairs_abs_gt_0_85": [
+        {
+          "param_a": "lambda_0",
+          "param_b": "kappa_0",
+          "correlation": 0.9682156428293743
+        },
+        {
+          "param_a": "lambda_0",
+          "param_b": "mod_lambda",
+          "correlation": 0.90569905495113
+        },
+        {
+          "param_a": "lambda_0",
+          "param_b": "mod_kappa",
+          "correlation": -0.9765066565550469
+        },
+        {
+          "param_a": "kappa_0",
+          "param_b": "mod_lambda",
+          "correlation": 0.8629708443467057
+        },
+        {
+          "param_a": "kappa_0",
+          "param_b": "mod_kappa",
+          "correlation": -0.9713486843299873
+        }
+      ]
+    }
+  }
+}
