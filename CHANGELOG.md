@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23 — Governance publication
+
+- Published `00_PROJECT_CONTROL/EMO-DIR-RECON-001_NOTATION-ENGINE-IDENTITY-RECONCILIATION.md` as the corrected read-only reconciliation record. It documents the P1–P4 byte-identity finding, V2 notation conflicts, `κ` consistency audit, historical P8 naming collision, and deferred change register.
+- Clarified that the Phase 1 notation correction replaces only the erroneous `P = input or perturbation` entry with `u(t)` and separately records `P(t)` as escalation state/pressure; this is not a global replacement of `P`.
+- Publication does not authorize engine implementation, overlay assembly, P8 remediation, wrapper/Observatory wiring, runtime verification, or Lake Command integration. Gate A remains BLOCKED; Decision 9 remains HOLD.
+
 All notable changes to the consolidated ASRE repository are recorded here. Entries describe repository changes and do not certify scientific validity or release readiness.
 
 ## 2026-12-23 — Consolidation and migration
