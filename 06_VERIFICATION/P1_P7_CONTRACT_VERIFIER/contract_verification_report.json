@@ -1,0 +1,50 @@
+{
+  "overall_ok": true,
+  "engine_root": "/home/kali/.gemini/antigravity/brain/6d81e8f7-9f56-40cc-b241-733350b6cf5e/scratch/p1p7_verify",
+  "v3_path": "/home/kali/antigravity/Untitled/p1p7_audit_review/phase2_3_correction_contract/P1_P7_CORRECTION_CONTRACT_V3.md",
+  "engine_fingerprint": {
+    "ok": true,
+    "expected_sha256": "0c4d284dde786a217fd46e2fd19627efe3ec3a46e07dc74cdefe8ab7826ee0ec",
+    "observed_sha256": "0c4d284dde786a217fd46e2fd19627efe3ec3a46e07dc74cdefe8ab7826ee0ec",
+    "match": true,
+    "per_file_sha256": {
+      "__init__.py": "6897742598d638666f9d34dddbeece425c12627649707f22186f02a201f2dfbd",
+      "baselines.py": "e799f9d17be6e993087966469a3d5bbc162d87c72602d7c340acb87afd7c7d5f",
+      "coordinates.py": "b323a7a6e51a61741f17fef11ecaf59c665e2616f4ca961c998911c036cc735a",
+      "escalation.py": "c5af40bd50d8de2a84dc700caf61d852f484843dc66c7f0bcfceba9d1609a78d",
+      "integration.py": "20ea0772c96c6b76a70c8465e21ac0653c5b28f370f266b9a7d7894c674fe895",
+      "metrics.py": "b1d340b1d9036e03b926c1601d79050fe4c3918c18c4776355a4d3d5b9e22ba2",
+      "primary_dynamics.py": "4ce4723b4a765938c3d573177f79bd4c384539ad3c9d4b4a50896ee3dee46c3a",
+      "provenance.py": "e0114a903e6f78222129c92e999b55d1ad60ddde5f50758ea09f070efe47a3aa",
+      "simulation.py": "4a5486cc47e45dad28799221fb22a6888d484e7bbe083da5ce9e85691c353573",
+      "state.py": "20c267ffa469af52d36c01081487985f3cd2206dab3755fdedc5777cfc9f344f"
+    }
+  },
+  "v3_validation": {
+    "ok": true,
+    "v3_sha256": "8dcff6b0b54fdbe5618cd88e7e82398c3224b8f6070fdac8c6677b92794125b0",
+    "missing_sections": [],
+    "missing_decisions": [],
+    "d8_preserved": true,
+    "ballot_marked_proposed_not_approved": true,
+    "missing_findings": [],
+    "missing_corrections": [],
+    "missing_benchmarks": []
+  },
+  "d7_benchmark_parameter_check": {
+    "ok": true,
+    "checked_field_counts": {
+      "PrimaryConfig": 3,
+      "BaselineConfig": 8,
+      "EscalationConfig": 29
+    },
+    "missing_fields_by_config": {}
+  },
+  "c09_rng_restoration": {
+    "ok": true,
+    "bit_generator": "PCG64",
+    "json_round_trip_bytes": 167,
+    "exact_draw_match": true,
+    "sample_first_draw": 0.6762546707509746
+  }
+}
